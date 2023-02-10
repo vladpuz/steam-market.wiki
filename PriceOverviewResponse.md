@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[types/PriceOverviewResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/PriceOverviewResponse.ts#L3)
+[types/PriceOverviewResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PriceOverviewResponse.ts#L3)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[types/PriceOverviewResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/PriceOverviewResponse.ts#L5)
+[types/PriceOverviewResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PriceOverviewResponse.ts#L5)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[types/PriceOverviewResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/PriceOverviewResponse.ts#L2)
+[types/PriceOverviewResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PriceOverviewResponse.ts#L2)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[types/PriceOverviewResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/PriceOverviewResponse.ts#L4)
+[types/PriceOverviewResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PriceOverviewResponse.ts#L4)

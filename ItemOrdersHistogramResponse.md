@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L9)
+[types/ItemOrdersHistogramResponse.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L9)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L6)
+[types/ItemOrdersHistogramResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L6)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L5)
+[types/ItemOrdersHistogramResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L5)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L13)
+[types/ItemOrdersHistogramResponse.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L13)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L11)
+[types/ItemOrdersHistogramResponse.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L11)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L12)
+[types/ItemOrdersHistogramResponse.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L12)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L7)
+[types/ItemOrdersHistogramResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L7)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L8)
+[types/ItemOrdersHistogramResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L8)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L14)
+[types/ItemOrdersHistogramResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L14)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L15)
+[types/ItemOrdersHistogramResponse.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L15)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L10)
+[types/ItemOrdersHistogramResponse.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L10)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L4)
+[types/ItemOrdersHistogramResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L4)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L3)
+[types/ItemOrdersHistogramResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L3)
 
 ___
 
@@ -157,4 +157,4 @@ ___
 
 #### Defined in
 
-[types/ItemOrdersHistogramResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/ItemOrdersHistogramResponse.ts#L2)
+[types/ItemOrdersHistogramResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/ItemOrdersHistogramResponse.ts#L2)

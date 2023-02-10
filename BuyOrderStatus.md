@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/BuyOrderStatus.ts#L3)
+[types/BuyOrderStatus.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/BuyOrderStatus.ts#L3)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/BuyOrderStatus.ts#L4)
+[types/BuyOrderStatus.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/BuyOrderStatus.ts#L4)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/BuyOrderStatus.ts#L7)
+[types/BuyOrderStatus.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/BuyOrderStatus.ts#L7)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/BuyOrderStatus.ts#L5)
+[types/BuyOrderStatus.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/BuyOrderStatus.ts#L5)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/BuyOrderStatus.ts#L6)
+[types/BuyOrderStatus.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/BuyOrderStatus.ts#L6)
 
 ___
 
@@ -69,4 +69,4 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/5ae6091/src/types/BuyOrderStatus.ts#L2)
+[types/BuyOrderStatus.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/BuyOrderStatus.ts#L2)
