@@ -59,7 +59,7 @@
 
 #### Defined in
 
-[SteamMarket.ts:43](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L43)
+[SteamMarket.ts:43](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L43)
 
 ## Methods
 
@@ -81,7 +81,7 @@
 
 #### Defined in
 
-[SteamMarket.ts:630](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L630)
+[SteamMarket.ts:630](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L630)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:611](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L611)
+[SteamMarket.ts:611](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L611)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:664](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L664)
+[SteamMarket.ts:664](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L664)
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:647](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L647)
+[SteamMarket.ts:647](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L647)
 
 ___
 
@@ -163,7 +163,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:684](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L684)
+[SteamMarket.ts:684](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L684)
 
 ___
 
@@ -183,7 +183,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:668](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L668)
+[SteamMarket.ts:668](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L668)
 
 ___
 
@@ -204,7 +204,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:569](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L569)
+[SteamMarket.ts:569](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L569)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:546](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L546)
+[SteamMarket.ts:546](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L546)
 
 ___
 
@@ -246,7 +246,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:599](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L599)
+[SteamMarket.ts:599](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L599)
 
 ___
 
@@ -267,7 +267,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:578](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L578)
+[SteamMarket.ts:578](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L578)
 
 ___
 
@@ -281,7 +281,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:198](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L198)
+[SteamMarket.ts:198](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L198)
 
 ___
 
@@ -295,7 +295,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:218](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L218)
+[SteamMarket.ts:218](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L218)
 
 ___
 
@@ -309,7 +309,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:206](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L206)
+[SteamMarket.ts:206](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L206)
 
 ___
 
@@ -323,7 +323,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:210](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L210)
+[SteamMarket.ts:210](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L210)
 
 ___
 
@@ -337,7 +337,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:222](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L222)
+[SteamMarket.ts:222](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L222)
 
 ___
 
@@ -351,7 +351,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:202](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L202)
+[SteamMarket.ts:202](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L202)
 
 ___
 
@@ -365,7 +365,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:214](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L214)
+[SteamMarket.ts:214](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L214)
 
 ___
 
@@ -379,7 +379,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:226](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L226)
+[SteamMarket.ts:226](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L226)
 
 ___
 
@@ -400,7 +400,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:309](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L309)
+[SteamMarket.ts:309](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L309)
 
 ___
 
@@ -421,7 +421,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:298](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L298)
+[SteamMarket.ts:298](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L298)
 
 ___
 
@@ -443,7 +443,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:347](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L347)
+[SteamMarket.ts:347](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L347)
 
 ___
 
@@ -465,7 +465,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:325](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L325)
+[SteamMarket.ts:325](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L325)
 
 ___
 
@@ -486,7 +486,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:500](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L500)
+[SteamMarket.ts:500](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L500)
 
 ___
 
@@ -507,7 +507,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:483](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L483)
+[SteamMarket.ts:483](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L483)
 
 ___
 
@@ -528,7 +528,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:457](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L457)
+[SteamMarket.ts:457](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L457)
 
 ___
 
@@ -549,7 +549,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:440](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L440)
+[SteamMarket.ts:440](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L440)
 
 ___
 
@@ -570,7 +570,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:425](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L425)
+[SteamMarket.ts:425](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L425)
 
 ___
 
@@ -591,7 +591,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:408](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L408)
+[SteamMarket.ts:408](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L408)
 
 ___
 
@@ -612,7 +612,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:397](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L397)
+[SteamMarket.ts:397](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L397)
 
 ___
 
@@ -633,7 +633,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:380](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L380)
+[SteamMarket.ts:380](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L380)
 
 ___
 
@@ -654,7 +654,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:254](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L254)
+[SteamMarket.ts:254](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L254)
 
 ___
 
@@ -675,7 +675,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:230](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L230)
+[SteamMarket.ts:230](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L230)
 
 ___
 
@@ -695,7 +695,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:160](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L160)
+[SteamMarket.ts:160](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L160)
 
 ___
 
@@ -715,7 +715,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:183](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L183)
+[SteamMarket.ts:183](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L183)
 
 ___
 
@@ -735,7 +735,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:171](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L171)
+[SteamMarket.ts:171](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L171)
 
 ___
 
@@ -755,4 +755,4 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:194](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/SteamMarket.ts#L194)
+[SteamMarket.ts:194](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/SteamMarket.ts#L194)

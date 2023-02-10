@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[types/Description.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/Description.ts#L4)
+[types/Description.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Description.ts#L4)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[types/Description.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/Description.ts#L5)
+[types/Description.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Description.ts#L5)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[types/Description.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/Description.ts#L2)
+[types/Description.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Description.ts#L2)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[types/Description.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/Description.ts#L3)
+[types/Description.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Description.ts#L3)

@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[types/Action.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/Action.ts#L2)
+[types/Action.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Action.ts#L2)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[types/Action.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/Action.ts#L3)
+[types/Action.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Action.ts#L3)

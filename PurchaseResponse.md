@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[types/PurchaseResponse.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L10)
+[types/PurchaseResponse.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L10)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:21](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L21)
+[types/PurchaseResponse.ts:21](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L21)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L13)
+[types/PurchaseResponse.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L13)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L9)
+[types/PurchaseResponse.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L9)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:23](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L23)
+[types/PurchaseResponse.ts:23](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L23)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:20](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L20)
+[types/PurchaseResponse.ts:20](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L20)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:25](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L25)
+[types/PurchaseResponse.ts:25](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L25)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L4)
+[types/PurchaseResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L4)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L8)
+[types/PurchaseResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L8)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L11)
+[types/PurchaseResponse.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L11)
 
 ___
 
@@ -135,7 +135,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L12)
+[types/PurchaseResponse.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L12)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:22](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L22)
+[types/PurchaseResponse.ts:22](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L22)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L15)
+[types/PurchaseResponse.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L15)
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:17](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L17)
+[types/PurchaseResponse.ts:17](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L17)
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:16](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L16)
+[types/PurchaseResponse.ts:16](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L16)
 
 ___
 
@@ -185,7 +185,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L5)
+[types/PurchaseResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L5)
 
 ___
 
@@ -195,7 +195,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:18](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L18)
+[types/PurchaseResponse.ts:18](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L18)
 
 ___
 
@@ -205,7 +205,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:19](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L19)
+[types/PurchaseResponse.ts:19](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L19)
 
 ___
 
@@ -215,7 +215,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L14)
+[types/PurchaseResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L14)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L7)
+[types/PurchaseResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L7)
 
 ___
 
@@ -235,7 +235,7 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:24](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L24)
+[types/PurchaseResponse.ts:24](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L24)
 
 ___
 
@@ -245,4 +245,4 @@ ___
 
 #### Defined in
 
-[types/PurchaseResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/PurchaseResponse.ts#L6)
+[types/PurchaseResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PurchaseResponse.ts#L6)

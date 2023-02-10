@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[types/MyHistory.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/MyHistory.ts#L11)
+[types/MyHistory.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L11)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/MyHistory.ts#L12)
+[types/MyHistory.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L12)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/MyHistory.ts#L14)
+[types/MyHistory.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L14)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/MyHistory.ts#L8)
+[types/MyHistory.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L8)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/MyHistory.ts#L13)
+[types/MyHistory.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L13)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/MyHistory.ts#L10)
+[types/MyHistory.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L10)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/MyHistory.ts#L7)
+[types/MyHistory.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L7)
 
 ___
 
@@ -91,4 +91,4 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/9a6fbaf/src/types/MyHistory.ts#L9)
+[types/MyHistory.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L9)
