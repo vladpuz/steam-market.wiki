@@ -4,6 +4,7 @@
 
 ### Properties
 
+- [\_data](../wiki/PriceOverview#_data)
 - [lowestPrice](../wiki/PriceOverview#lowestprice)
 - [medianPrice](../wiki/PriceOverview#medianprice)
 - [success](../wiki/PriceOverview#success)
@@ -11,13 +12,23 @@
 
 ## Properties
 
+### \_data
+
+• **\_data**: [`PriceOverviewResponse`](../wiki/PriceOverviewResponse)
+
+#### Defined in
+
+[types/PriceOverview.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceOverview.ts#L4)
+
+___
+
 ### lowestPrice
 
 • **lowestPrice**: `string`
 
 #### Defined in
 
-[types/PriceOverview.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PriceOverview.ts#L3)
+[types/PriceOverview.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceOverview.ts#L6)
 
 ___
 
@@ -27,7 +38,7 @@ ___
 
 #### Defined in
 
-[types/PriceOverview.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PriceOverview.ts#L5)
+[types/PriceOverview.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceOverview.ts#L8)
 
 ___
 
@@ -37,7 +48,7 @@ ___
 
 #### Defined in
 
-[types/PriceOverview.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PriceOverview.ts#L2)
+[types/PriceOverview.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceOverview.ts#L5)
 
 ___
 
@@ -47,4 +58,4 @@ ___
 
 #### Defined in
 
-[types/PriceOverview.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/PriceOverview.ts#L4)
+[types/PriceOverview.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceOverview.ts#L7)

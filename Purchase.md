@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[types/Purchase.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L10)
+[types/Purchase.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L10)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:21](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L21)
+[types/Purchase.ts:21](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L21)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L13)
+[types/Purchase.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L13)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L9)
+[types/Purchase.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L9)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:23](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L23)
+[types/Purchase.ts:23](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L23)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:20](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L20)
+[types/Purchase.ts:20](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L20)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:25](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L25)
+[types/Purchase.ts:25](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L25)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L4)
+[types/Purchase.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L4)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L8)
+[types/Purchase.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L8)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L11)
+[types/Purchase.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L11)
 
 ___
 
@@ -135,7 +135,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L12)
+[types/Purchase.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L12)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:22](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L22)
+[types/Purchase.ts:22](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L22)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L15)
+[types/Purchase.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L15)
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:17](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L17)
+[types/Purchase.ts:17](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L17)
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:16](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L16)
+[types/Purchase.ts:16](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L16)
 
 ___
 
@@ -185,7 +185,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L5)
+[types/Purchase.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L5)
 
 ___
 
@@ -195,7 +195,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:18](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L18)
+[types/Purchase.ts:18](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L18)
 
 ___
 
@@ -205,7 +205,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:19](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L19)
+[types/Purchase.ts:19](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L19)
 
 ___
 
@@ -215,7 +215,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L14)
+[types/Purchase.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L14)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L7)
+[types/Purchase.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L7)
 
 ___
 
@@ -235,7 +235,7 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:24](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L24)
+[types/Purchase.ts:24](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L24)
 
 ___
 
@@ -245,4 +245,4 @@ ___
 
 #### Defined in
 
-[types/Purchase.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Purchase.ts#L6)
+[types/Purchase.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Purchase.ts#L6)

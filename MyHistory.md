@@ -4,6 +4,7 @@
 
 ### Properties
 
+- [\_data](../wiki/MyHistory#_data)
 - [assets](../wiki/MyHistory#assets)
 - [events](../wiki/MyHistory#events)
 - [listings](../wiki/MyHistory#listings)
@@ -15,13 +16,23 @@
 
 ## Properties
 
+### \_data
+
+• **\_data**: [`MyHistoryResponse`](../wiki/MyHistoryResponse)
+
+#### Defined in
+
+[types/MyHistory.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L8)
+
+___
+
 ### assets
 
 • **assets**: [`Asset`](../wiki/Asset)[]
 
 #### Defined in
 
-[types/MyHistory.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L11)
+[types/MyHistory.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L13)
 
 ___
 
@@ -31,7 +42,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L12)
+[types/MyHistory.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L14)
 
 ___
 
@@ -41,7 +52,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L14)
+[types/MyHistory.ts:16](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L16)
 
 ___
 
@@ -51,7 +62,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L8)
+[types/MyHistory.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L10)
 
 ___
 
@@ -61,7 +72,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L13)
+[types/MyHistory.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L15)
 
 ___
 
@@ -71,7 +82,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L10)
+[types/MyHistory.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L12)
 
 ___
 
@@ -81,7 +92,7 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L7)
+[types/MyHistory.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L9)
 
 ___
 
@@ -91,4 +102,4 @@ ___
 
 #### Defined in
 
-[types/MyHistory.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistory.ts#L9)
+[types/MyHistory.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistory.ts#L11)

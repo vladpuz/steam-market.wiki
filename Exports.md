@@ -28,6 +28,7 @@
 - [Description](../wiki/Description)
 - [Event](../wiki/Event)
 - [EventResponse](../wiki/EventResponse)
+- [ItemNameId](../wiki/ItemNameId)
 - [ItemOrdersHistogram](../wiki/ItemOrdersHistogram)
 - [ItemOrdersHistogramResponse](../wiki/ItemOrdersHistogramResponse)
 - [Listing](../wiki/Listing)
@@ -46,3 +47,17 @@
 - [Search](../wiki/Search)
 - [SearchOptions](../wiki/SearchOptions)
 - [SearchResponse](../wiki/SearchResponse)
+
+### Type Aliases
+
+- [ItemNameIdResponse](../wiki/Exports#itemnameidresponse)
+
+## Type Aliases
+
+### ItemNameIdResponse
+
+Ƭ **ItemNameIdResponse**: `string`
+
+#### Defined in
+
+[types/ItemNameIdResponse.ts:1](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/ItemNameIdResponse.ts#L1)

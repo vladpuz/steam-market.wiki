@@ -4,10 +4,21 @@
 
 ### Properties
 
+- [\_data](../wiki/CreateBuyOrder#_data)
 - [buyOrderId](../wiki/CreateBuyOrder#buyorderid)
 - [success](../wiki/CreateBuyOrder#success)
 
 ## Properties
+
+### \_data
+
+• **\_data**: [`CreateBuyOrderResponse`](../wiki/CreateBuyOrderResponse)
+
+#### Defined in
+
+[types/CreateBuyOrder.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateBuyOrder.ts#L4)
+
+___
 
 ### buyOrderId
 
@@ -15,7 +26,7 @@
 
 #### Defined in
 
-[types/CreateBuyOrder.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/CreateBuyOrder.ts#L3)
+[types/CreateBuyOrder.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateBuyOrder.ts#L6)
 
 ___
 
@@ -25,4 +36,4 @@ ___
 
 #### Defined in
 
-[types/CreateBuyOrder.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/CreateBuyOrder.ts#L2)
+[types/CreateBuyOrder.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateBuyOrder.ts#L5)

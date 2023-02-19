@@ -4,6 +4,7 @@
 
 ### Properties
 
+- [\_data](../wiki/Search#_data)
 - [pageSize](../wiki/Search#pagesize)
 - [results](../wiki/Search#results)
 - [searchData](../wiki/Search#searchdata)
@@ -13,13 +14,23 @@
 
 ## Properties
 
+### \_data
+
+• **\_data**: [`SearchResponse`](../wiki/SearchResponse)
+
+#### Defined in
+
+[types/Search.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L4)
+
+___
+
 ### pageSize
 
 • **pageSize**: `number`
 
 #### Defined in
 
-[types/Search.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Search.ts#L4)
+[types/Search.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L7)
 
 ___
 
@@ -29,7 +40,7 @@ ___
 
 #### Defined in
 
-[types/Search.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Search.ts#L14)
+[types/Search.ts:17](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L17)
 
 ___
 
@@ -50,7 +61,7 @@ ___
 
 #### Defined in
 
-[types/Search.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Search.ts#L6)
+[types/Search.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L9)
 
 ___
 
@@ -60,7 +71,7 @@ ___
 
 #### Defined in
 
-[types/Search.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Search.ts#L3)
+[types/Search.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L6)
 
 ___
 
@@ -70,7 +81,7 @@ ___
 
 #### Defined in
 
-[types/Search.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Search.ts#L2)
+[types/Search.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L5)
 
 ___
 
@@ -80,4 +91,4 @@ ___
 
 #### Defined in
 
-[types/Search.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/Search.ts#L5)
+[types/Search.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L8)

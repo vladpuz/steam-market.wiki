@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[types/MyHistoryResponse.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistoryResponse.ts#L11)
+[types/MyHistoryResponse.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistoryResponse.ts#L11)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[types/MyHistoryResponse.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistoryResponse.ts#L12)
+[types/MyHistoryResponse.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistoryResponse.ts#L12)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[types/MyHistoryResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistoryResponse.ts#L14)
+[types/MyHistoryResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistoryResponse.ts#L14)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[types/MyHistoryResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistoryResponse.ts#L8)
+[types/MyHistoryResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistoryResponse.ts#L8)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[types/MyHistoryResponse.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistoryResponse.ts#L13)
+[types/MyHistoryResponse.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistoryResponse.ts#L13)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[types/MyHistoryResponse.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistoryResponse.ts#L10)
+[types/MyHistoryResponse.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistoryResponse.ts#L10)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[types/MyHistoryResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistoryResponse.ts#L7)
+[types/MyHistoryResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistoryResponse.ts#L7)
 
 ___
 
@@ -91,4 +91,4 @@ ___
 
 #### Defined in
 
-[types/MyHistoryResponse.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/MyHistoryResponse.ts#L9)
+[types/MyHistoryResponse.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyHistoryResponse.ts#L9)

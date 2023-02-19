@@ -4,6 +4,7 @@
 
 ### Properties
 
+- [\_data](../wiki/BuyOrderStatus#_data)
 - [active](../wiki/BuyOrderStatus#active)
 - [purchased](../wiki/BuyOrderStatus#purchased)
 - [purchases](../wiki/BuyOrderStatus#purchases)
@@ -13,13 +14,23 @@
 
 ## Properties
 
+### \_data
+
+• **\_data**: [`BuyOrderStatusResponse`](../wiki/BuyOrderStatusResponse)
+
+#### Defined in
+
+[types/BuyOrderStatus.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderStatus.ts#L4)
+
+___
+
 ### active
 
 • **active**: `boolean`
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/BuyOrderStatus.ts#L3)
+[types/BuyOrderStatus.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderStatus.ts#L6)
 
 ___
 
@@ -29,7 +40,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/BuyOrderStatus.ts#L4)
+[types/BuyOrderStatus.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderStatus.ts#L7)
 
 ___
 
@@ -39,7 +50,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/BuyOrderStatus.ts#L7)
+[types/BuyOrderStatus.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderStatus.ts#L10)
 
 ___
 
@@ -49,7 +60,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/BuyOrderStatus.ts#L5)
+[types/BuyOrderStatus.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderStatus.ts#L8)
 
 ___
 
@@ -59,7 +70,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/BuyOrderStatus.ts#L6)
+[types/BuyOrderStatus.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderStatus.ts#L9)
 
 ___
 
@@ -69,4 +80,4 @@ ___
 
 #### Defined in
 
-[types/BuyOrderStatus.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/BuyOrderStatus.ts#L2)
+[types/BuyOrderStatus.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderStatus.ts#L5)

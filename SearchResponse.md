@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[types/SearchResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/SearchResponse.ts#L4)
+[types/SearchResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L4)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/SearchResponse.ts#L14)
+[types/SearchResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L14)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/SearchResponse.ts#L6)
+[types/SearchResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L6)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/SearchResponse.ts#L3)
+[types/SearchResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L3)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/SearchResponse.ts#L2)
+[types/SearchResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L2)
 
 ___
 
@@ -80,4 +80,4 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/SearchResponse.ts#L5)
+[types/SearchResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L5)

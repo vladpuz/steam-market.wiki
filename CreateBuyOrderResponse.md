@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[types/CreateBuyOrderResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/CreateBuyOrderResponse.ts#L3)
+[types/CreateBuyOrderResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateBuyOrderResponse.ts#L3)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[types/CreateBuyOrderResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/3d65613/src/types/CreateBuyOrderResponse.ts#L2)
+[types/CreateBuyOrderResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateBuyOrderResponse.ts#L2)
