@@ -1,4 +1,10 @@
-# Interface: PriceHistory
+# Interface: PriceHistory<T\>
+
+## Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | [`PriceHistoryResponse`](../wiki/PriceHistoryResponse) |
 
 ## Table of contents
 
@@ -14,11 +20,11 @@
 
 ### \_data
 
-• **\_data**: [`PriceHistoryResponse`](../wiki/PriceHistoryResponse)
+• **\_data**: `T`
 
 #### Defined in
 
-[types/PriceHistory.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistory.ts#L4)
+[types/PriceHistory.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistory.ts#L5)
 
 ___
 
@@ -28,7 +34,7 @@ ___
 
 #### Defined in
 
-[types/PriceHistory.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistory.ts#L6)
+[types/PriceHistory.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistory.ts#L7)
 
 ___
 
@@ -38,17 +44,17 @@ ___
 
 #### Defined in
 
-[types/PriceHistory.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistory.ts#L7)
+[types/PriceHistory.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistory.ts#L8)
 
 ___
 
 ### prices
 
-• **prices**: { `datetime`: `string` ; `price`: `number` ; `volume`: `number`  }[]
+• **prices**: [`Price`](../wiki/Price)[]
 
 #### Defined in
 
-[types/PriceHistory.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistory.ts#L8)
+[types/PriceHistory.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistory.ts#L9)
 
 ___
 
@@ -58,4 +64,4 @@ ___
 
 #### Defined in
 
-[types/PriceHistory.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistory.ts#L5)
+[types/PriceHistory.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistory.ts#L6)

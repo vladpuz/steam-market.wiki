@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[types/Event.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Event.ts#L8)
+[types/Event.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Event.ts#L8)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[types/Event.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Event.ts#L4)
+[types/Event.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Event.ts#L4)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[types/Event.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Event.ts#L2)
+[types/Event.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Event.ts#L2)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[types/Event.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Event.ts#L3)
+[types/Event.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Event.ts#L3)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[types/Event.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Event.ts#L7)
+[types/Event.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Event.ts#L7)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[types/Event.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Event.ts#L5)
+[types/Event.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Event.ts#L5)
 
 ___
 
@@ -80,4 +80,4 @@ ___
 
 #### Defined in
 
-[types/Event.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Event.ts#L6)
+[types/Event.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Event.ts#L6)

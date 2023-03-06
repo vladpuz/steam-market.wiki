@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[types/MyListings.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L7)
+[types/MyListings.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L7)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L11)
+[types/MyListings.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L11)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:17](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L17)
+[types/MyListings.ts:17](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L17)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L14)
+[types/MyListings.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L14)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L15)
+[types/MyListings.ts:15](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L15)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:16](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L16)
+[types/MyListings.ts:16](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L16)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L13)
+[types/MyListings.ts:13](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L13)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L9)
+[types/MyListings.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L9)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L12)
+[types/MyListings.ts:12](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L12)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L8)
+[types/MyListings.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L8)
 
 ___
 
@@ -124,4 +124,4 @@ ___
 
 #### Defined in
 
-[types/MyListings.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MyListings.ts#L10)
+[types/MyListings.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MyListings.ts#L10)

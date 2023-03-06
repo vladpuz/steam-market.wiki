@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[types/BuyOrder.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrder.ts#L4)
+[types/BuyOrder.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrder.ts#L4)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrder.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrder.ts#L10)
+[types/BuyOrder.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrder.ts#L10)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrder.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrder.ts#L11)
+[types/BuyOrder.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrder.ts#L11)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrder.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrder.ts#L5)
+[types/BuyOrder.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrder.ts#L5)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrder.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrder.ts#L7)
+[types/BuyOrder.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrder.ts#L7)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrder.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrder.ts#L8)
+[types/BuyOrder.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrder.ts#L8)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrder.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrder.ts#L9)
+[types/BuyOrder.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrder.ts#L9)
 
 ___
 
@@ -91,4 +91,4 @@ ___
 
 #### Defined in
 
-[types/BuyOrder.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrder.ts#L6)
+[types/BuyOrder.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrder.ts#L6)

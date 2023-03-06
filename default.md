@@ -21,8 +21,8 @@
 - [getSessionId](../wiki/default#getsessionid)
 - [getUnits](../wiki/default#getunits)
 - [getVanityURL](../wiki/default#getvanityurl)
-- [itemNameId](../wiki/default#itemnameid)
 - [itemOrdersHistogram](../wiki/default#itemordershistogram)
+- [listings](../wiki/default#listings)
 - [myHistory](../wiki/default#myhistory)
 - [myListings](../wiki/default#mylistings)
 - [priceHistory](../wiki/default#pricehistory)
@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[SteamMarket.ts:45](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L45)
+[SteamMarket.ts:46](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L46)
 
 ## Methods
 
@@ -69,7 +69,7 @@
 
 #### Defined in
 
-[SteamMarket.ts:567](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L567)
+[SteamMarket.ts:620](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L620)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:594](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L594)
+[SteamMarket.ts:647](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L647)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:611](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L611)
+[SteamMarket.ts:664](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L664)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:512](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L512)
+[SteamMarket.ts:565](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L565)
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:539](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L539)
+[SteamMarket.ts:592](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L592)
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:200](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L200)
+[SteamMarket.ts:201](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L201)
 
 ___
 
@@ -179,7 +179,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:220](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L220)
+[SteamMarket.ts:221](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L221)
 
 ___
 
@@ -193,7 +193,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:208](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L208)
+[SteamMarket.ts:209](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L209)
 
 ___
 
@@ -207,7 +207,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:212](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L212)
+[SteamMarket.ts:213](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L213)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:224](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L224)
+[SteamMarket.ts:225](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L225)
 
 ___
 
@@ -235,7 +235,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:204](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L204)
+[SteamMarket.ts:205](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L205)
 
 ___
 
@@ -249,7 +249,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:216](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L216)
+[SteamMarket.ts:217](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L217)
 
 ___
 
@@ -263,28 +263,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:228](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L228)
-
-___
-
-### itemNameId
-
-▸ **itemNameId**(`appId`, `marketHashName`): `Promise`<[`ItemNameId`](../wiki/ItemNameId)\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `appId` | `number` |
-| `marketHashName` | `string` |
-
-#### Returns
-
-`Promise`<[`ItemNameId`](../wiki/ItemNameId)\>
-
-#### Defined in
-
-[SteamMarket.ts:295](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L295)
+[SteamMarket.ts:229](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L229)
 
 ___
 
@@ -306,7 +285,28 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:320](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L320)
+[SteamMarket.ts:373](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L373)
+
+___
+
+### listings
+
+▸ **listings**(`appId`, `marketHashName`): `Promise`<[`Listings`](../wiki/Listings)\>
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `appId` | `number` |
+| `marketHashName` | `string` |
+
+#### Returns
+
+`Promise`<[`Listings`](../wiki/Listings)\>
+
+#### Defined in
+
+[SteamMarket.ts:296](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L296)
 
 ___
 
@@ -327,7 +327,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:454](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L454)
+[SteamMarket.ts:507](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L507)
 
 ___
 
@@ -348,13 +348,13 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:416](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L416)
+[SteamMarket.ts:469](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L469)
 
 ___
 
 ### priceHistory
 
-▸ **priceHistory**(`appId`, `marketHashName`): `Promise`<[`PriceHistory`](../wiki/PriceHistory)\>
+▸ **priceHistory**(`appId`, `marketHashName`): `Promise`<[`PriceHistory`](../wiki/PriceHistory)<[`PriceHistoryResponse`](../wiki/PriceHistoryResponse)\>\>
 
 #### Parameters
 
@@ -365,11 +365,11 @@ ___
 
 #### Returns
 
-`Promise`<[`PriceHistory`](../wiki/PriceHistory)\>
+`Promise`<[`PriceHistory`](../wiki/PriceHistory)<[`PriceHistoryResponse`](../wiki/PriceHistoryResponse)\>\>
 
 #### Defined in
 
-[SteamMarket.ts:389](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L389)
+[SteamMarket.ts:442](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L442)
 
 ___
 
@@ -390,7 +390,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:366](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L366)
+[SteamMarket.ts:419](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L419)
 
 ___
 
@@ -411,7 +411,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:232](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L232)
+[SteamMarket.ts:233](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L233)
 
 ___
 
@@ -431,7 +431,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:162](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L162)
+[SteamMarket.ts:163](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L163)
 
 ___
 
@@ -451,7 +451,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:185](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L185)
+[SteamMarket.ts:186](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L186)
 
 ___
 
@@ -471,7 +471,7 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:173](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L173)
+[SteamMarket.ts:174](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L174)
 
 ___
 
@@ -491,4 +491,4 @@ ___
 
 #### Defined in
 
-[SteamMarket.ts:196](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/SteamMarket.ts#L196)
+[SteamMarket.ts:197](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/SteamMarket.ts#L197)

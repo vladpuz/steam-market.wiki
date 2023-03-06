@@ -19,17 +19,17 @@
 
 #### Defined in
 
-[types/SearchResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L4)
+[types/SearchResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/SearchResponse.ts#L6)
 
 ___
 
 ### results
 
-• **results**: { `app_icon`: `string` ; `app_name`: `string` ; `asset_description`: { `appid`: `number` ; `background_color`: `string` ; `classid`: `string` ; `commodity`: `number` ; `icon_url`: `string` ; `instanceid`: `string` ; `market_hash_name`: `string` ; `market_name`: `string` ; `name`: `string` ; `name_color`: `string` ; `tradable`: `number` ; `type`: `string`  } ; `hash_name`: `string` ; `name`: `string` ; `sale_price_text`: `string` ; `sell_listings`: `number` ; `sell_price`: `number` ; `sell_price_text`: `string`  }[]
+• **results**: [`SearchResultResponse`](../wiki/SearchResultResponse)[]
 
 #### Defined in
 
-[types/SearchResponse.ts:14](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L14)
+[types/SearchResponse.ts:16](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/SearchResponse.ts#L16)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L6)
+[types/SearchResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/SearchResponse.ts#L8)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L3)
+[types/SearchResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/SearchResponse.ts#L5)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L2)
+[types/SearchResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/SearchResponse.ts#L4)
 
 ___
 
@@ -80,4 +80,4 @@ ___
 
 #### Defined in
 
-[types/SearchResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/SearchResponse.ts#L5)
+[types/SearchResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/SearchResponse.ts#L7)

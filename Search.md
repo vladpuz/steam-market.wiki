@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[types/Search.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L4)
+[types/Search.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Search.ts#L5)
 
 ___
 
@@ -30,17 +30,17 @@ ___
 
 #### Defined in
 
-[types/Search.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L7)
+[types/Search.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Search.ts#L8)
 
 ___
 
 ### results
 
-• **results**: { `appIcon`: `string` ; `appName`: `string` ; `assetDescription`: { `appId`: `number` ; `backgroundColor`: `string` ; `classId`: `string` ; `commodity`: `boolean` ; `iconUrl`: `string` ; `instanceId`: `string` ; `marketHashName`: `string` ; `marketName`: `string` ; `name`: `string` ; `nameColor`: `string` ; `tradable`: `boolean` ; `type`: `string`  } ; `hashName`: `string` ; `name`: `string` ; `salePriceText`: `string` ; `sellListings`: `number` ; `sellPrice`: `number` ; `sellPriceText`: `string`  }[]
+• **results**: [`SearchResult`](../wiki/SearchResult)[]
 
 #### Defined in
 
-[types/Search.ts:17](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L17)
+[types/Search.ts:18](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Search.ts#L18)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[types/Search.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L9)
+[types/Search.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Search.ts#L10)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[types/Search.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L6)
+[types/Search.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Search.ts#L7)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[types/Search.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L5)
+[types/Search.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Search.ts#L6)
 
 ___
 
@@ -91,4 +91,4 @@ ___
 
 #### Defined in
 
-[types/Search.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/Search.ts#L8)
+[types/Search.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/Search.ts#L9)

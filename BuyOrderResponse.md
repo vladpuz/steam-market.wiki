@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[types/BuyOrderResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderResponse.ts#L4)
+[types/BuyOrderResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrderResponse.ts#L4)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderResponse.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderResponse.ts#L10)
+[types/BuyOrderResponse.ts:10](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrderResponse.ts#L10)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderResponse.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderResponse.ts#L11)
+[types/BuyOrderResponse.ts:11](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrderResponse.ts#L11)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderResponse.ts#L5)
+[types/BuyOrderResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrderResponse.ts#L5)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderResponse.ts#L7)
+[types/BuyOrderResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrderResponse.ts#L7)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderResponse.ts#L8)
+[types/BuyOrderResponse.ts:8](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrderResponse.ts#L8)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[types/BuyOrderResponse.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderResponse.ts#L9)
+[types/BuyOrderResponse.ts:9](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrderResponse.ts#L9)
 
 ___
 
@@ -91,4 +91,4 @@ ___
 
 #### Defined in
 
-[types/BuyOrderResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/BuyOrderResponse.ts#L6)
+[types/BuyOrderResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/BuyOrderResponse.ts#L6)

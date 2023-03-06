@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[types/MarketOptions.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MarketOptions.ts#L2)
+[types/MarketOptions.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MarketOptions.ts#L2)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[types/MarketOptions.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MarketOptions.ts#L3)
+[types/MarketOptions.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MarketOptions.ts#L3)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[types/MarketOptions.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/MarketOptions.ts#L4)
+[types/MarketOptions.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/MarketOptions.ts#L4)

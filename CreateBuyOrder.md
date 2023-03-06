@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[types/CreateBuyOrder.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateBuyOrder.ts#L4)
+[types/CreateBuyOrder.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/CreateBuyOrder.ts#L4)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[types/CreateBuyOrder.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateBuyOrder.ts#L6)
+[types/CreateBuyOrder.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/CreateBuyOrder.ts#L6)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[types/CreateBuyOrder.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateBuyOrder.ts#L5)
+[types/CreateBuyOrder.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/CreateBuyOrder.ts#L5)

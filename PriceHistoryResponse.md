@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[types/PriceHistoryResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistoryResponse.ts#L3)
+[types/PriceHistoryResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistoryResponse.ts#L5)
 
 ___
 
@@ -27,17 +27,17 @@ ___
 
 #### Defined in
 
-[types/PriceHistoryResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistoryResponse.ts#L4)
+[types/PriceHistoryResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistoryResponse.ts#L6)
 
 ___
 
 ### prices
 
-• **prices**: [`string`, `number`, `string`][]
+• **prices**: [`PriceResponse`](../wiki/Exports#priceresponse)[]
 
 #### Defined in
 
-[types/PriceHistoryResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistoryResponse.ts#L5)
+[types/PriceHistoryResponse.ts:7](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistoryResponse.ts#L7)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[types/PriceHistoryResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/PriceHistoryResponse.ts#L2)
+[types/PriceHistoryResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/PriceHistoryResponse.ts#L4)

@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[types/CreateSellOrderResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateSellOrderResponse.ts#L6)
+[types/CreateSellOrderResponse.ts:6](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/CreateSellOrderResponse.ts#L6)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[types/CreateSellOrderResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateSellOrderResponse.ts#L5)
+[types/CreateSellOrderResponse.ts:5](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/CreateSellOrderResponse.ts#L5)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[types/CreateSellOrderResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateSellOrderResponse.ts#L4)
+[types/CreateSellOrderResponse.ts:4](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/CreateSellOrderResponse.ts#L4)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[types/CreateSellOrderResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateSellOrderResponse.ts#L3)
+[types/CreateSellOrderResponse.ts:3](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/CreateSellOrderResponse.ts#L3)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[types/CreateSellOrderResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/2c88474/src/types/CreateSellOrderResponse.ts#L2)
+[types/CreateSellOrderResponse.ts:2](https://github.com/vladislav-puzyrev/steam-market/blob/5b4005b/src/types/CreateSellOrderResponse.ts#L2)
